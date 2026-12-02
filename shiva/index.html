@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Institut Beauté Shiva — Bassens (Savoie)</title>
+<meta name="description" content="Institut de beauté à Bassens, en Savoie, depuis 1991. Soins du visage, épilation, onglerie, LPG, Jet Peel et modelage.">
+<style>
+  :root{
+    --ink:#221a1e;
+    --ink-soft:#5a4e54;
+    --paper:#ffffff;
+    --paper-2:#f6f2ef;
+    --line:#e7ded8;
+    --plum:#5b2a45;
+    --plum-deep:#3f1d31;
+    --taupe:#9c7b68;
+    --gold:#b0813a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--paper);line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{line-height:1.12;letter-spacing:-.01em;font-weight:700}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(1.1) blur(6px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{font-weight:700;font-size:19px;letter-spacing:.14em;text-transform:uppercase}
+  .brand small{display:block;font-size:10px;letter-spacing:.3em;color:var(--taupe);font-weight:600;margin-top:2px}
+  nav a{margin:0 16px;font-size:14px;color:var(--ink-soft)}
+  nav a:hover{color:var(--plum)}
+  .btn{display:inline-block;background:var(--plum);color:#fff;padding:12px 22px;border-radius:2px;
+    font-size:14px;font-weight:600;letter-spacing:.02em;transition:background .2s}
+  .btn:hover{background:var(--plum-deep)}
+  .menu-links{display:flex;align-items:center}
+  @media(max-width:760px){.menu-links nav{display:none}}
+
+  /* Hero */
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:560px}
+  .hero-text{display:flex;flex-direction:column;justify-content:center;padding:72px 56px 72px 0}
+  .since{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:22px}
+  .hero h1{font-size:clamp(38px,5.4vw,62px);color:var(--plum-deep)}
+  .hero p.lead{margin:22px 0 34px;font-size:18px;color:var(--ink-soft);max-width:34ch}
+  .hero .loc{font-size:14px;color:var(--taupe);margin-top:26px;letter-spacing:.04em}
+  .hero-photo{background:
+      linear-gradient(135deg,var(--plum) 0%,var(--plum-deep) 100%);
+    position:relative;display:flex;align-items:flex-end;justify-content:flex-start}
+  .hero-photo .ph{color:rgba(255,255,255,.72);font-size:12.5px;letter-spacing:.04em;
+    padding:18px 20px;border:1px dashed rgba(255,255,255,.4);margin:24px;border-radius:2px}
+  @media(max-width:860px){.hero{grid-template-columns:1fr}.hero-text{padding:56px 0 40px}
+    .hero-photo{min-height:280px}}
+
+  /* Services */
+  section{padding:84px 0}
+  .eyebrow{display:none} /* volontairement non utilisé */
+  .sec-title{font-size:clamp(26px,3.4vw,38px);color:var(--plum-deep);max-width:20ch}
+  .sec-intro{color:var(--ink-soft);margin:16px 0 48px;max-width:56ch;font-size:17px}
+  .services{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .svc{padding:26px 0;border-top:1px solid var(--line)}
+  .svc h3{font-size:20px;color:var(--ink)}
+  .svc p{color:var(--ink-soft);font-size:15px;margin-top:8px}
+  @media(max-width:700px){.services{grid-template-columns:1fr}}
+
+  /* Institut */
+  .about{background:var(--paper-2)}
+  .about .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .about-photo{background:linear-gradient(135deg,#d9c7bb,#b89a86);min-height:360px;border-radius:2px;
+    display:flex;align-items:flex-end}
+  .about-photo .ph{color:rgba(40,25,30,.6);font-size:12.5px;padding:16px 18px;
+    border:1px dashed rgba(40,25,30,.35);margin:22px;border-radius:2px}
+  .about h2{font-size:clamp(26px,3.2vw,36px);color:var(--plum-deep)}
+  .about p{color:var(--ink-soft);margin-top:18px;font-size:17px}
+  @media(max-width:800px){.about .grid{grid-template-columns:1fr}}
+
+  /* Contact */
+  .contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .info div{padding:18px 0;border-top:1px solid var(--line)}
+  .info .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe);font-weight:700}
+  .info .v{font-size:17px;margin-top:4px}
+  .todo{color:var(--gold);font-weight:600}
+  .cta-box{background:var(--plum-deep);color:#fff;padding:44px;border-radius:2px;
+    display:flex;flex-direction:column;justify-content:center}
+  .cta-box h3{font-size:24px}
+  .cta-box p{color:rgba(255,255,255,.78);margin:14px 0 26px;font-size:15px}
+  .cta-box .btn{background:#fff;color:var(--plum-deep);align-self:flex-start}
+  .cta-box .btn:hover{background:#f0e6ec}
+  @media(max-width:800px){.contact .grid{grid-template-columns:1fr}}
+
+  footer{background:var(--ink);color:rgba(255,255,255,.7);padding:40px 0;font-size:14px}
+  footer .bar{height:auto;flex-wrap:wrap;gap:12px}
+  footer .brand{color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">Beauté Shiva<small>Institut · Bassens</small></div>
+    <div class="menu-links">
+      <nav>
+        <a href="#prestations">Prestations</a>
+        <a href="#institut">L'institut</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="https://www.planity.com/beaute-shiva-73000-bassens" style="margin-left:18px" target="_blank" rel="noopener">Prendre rendez-vous</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-text">
+      <div class="since">Institut de beauté depuis 1991</div>
+      <h1>L'institut Beauté Shiva, à Bassens.</h1>
+      <p class="lead">Le soin du visage, du corps et des ongles, dans un institut qui prend soin de la Savoie depuis plus de trente ans.</p>
+      <a class="btn" href="https://www.planity.com/beaute-shiva-73000-bassens" style="align-self:flex-start" target="_blank" rel="noopener">Prendre rendez-vous</a>
+      <div class="loc">Bassens · Savoie (73)</div>
+    </div>
+    <div class="hero-photo">
+      <span class="ph">Photo de l'institut — à remplacer par vos clichés</span>
+    </div>
+  </div>
+</div>
+
+<section id="prestations">
+  <div class="wrap">
+    <h2 class="sec-title">Nos prestations</h2>
+    <p class="sec-intro">Des soins du visage aux soins du corps, en passant par l'onglerie et l'épilation — chaque rendez-vous est adapté à votre peau et à vos envies.</p>
+    <div class="services">
+      <div class="svc"><h3>Soin du visage</h3><p>Soins adaptés à votre type de peau, pour nettoyer, hydrater et faire du bien.</p></div>
+      <div class="svc"><h3>Jet Peel</h3><p>Nettoyage et oxygénation de la peau en profondeur, sans agresser l'épiderme.</p></div>
+      <div class="svc"><h3>LPG</h3><p>Technique de modelage du corps pour raffermir et affiner la silhouette.</p></div>
+      <div class="svc"><h3>Modelage</h3><p>Un temps de détente pour relâcher les tensions du corps.</p></div>
+      <div class="svc"><h3>Onglerie</h3><p>Mains et pieds : pose, vernis et manucure soignée.</p></div>
+      <div class="svc"><h3>Épilation</h3><p>Épilation visage et corps, en douceur, pour une peau nette durablement.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="institut" class="about">
+  <div class="wrap grid">
+    <div class="about-photo"><span class="ph">Photo intérieur / équipe — à remplacer</span></div>
+    <div>
+      <h2>Un institut de confiance depuis 1991.</h2>
+      <p>Installé à Bassens, Beauté Shiva accompagne ses clientes et clients depuis plus de trente ans. Un savoir-faire qui se transmet d'un rendez-vous à l'autre, avec la même attention : vous écouter, et prendre soin de vous.</p>
+      <p>Que ce soit pour un soin ponctuel ou un rendez-vous régulier, vous êtes reçu·e dans un cadre calme, par une équipe qui connaît son métier.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap grid">
+    <div class="info">
+      <h2 class="sec-title" style="margin-bottom:24px">Nous trouver</h2>
+      <div><div class="k">Adresse</div><div class="v todo">À compléter — votre adresse exacte à Bassens</div></div>
+      <div><div class="k">Téléphone</div><div class="v todo">À compléter</div></div>
+      <div><div class="k">Horaires</div><div class="v todo">À compléter</div></div>
+      <div><div class="k">Instagram</div><div class="v"><a href="https://instagram.com/institutbeauteshiva" target="_blank" rel="noopener">@institutbeauteshiva</a></div></div>
+    </div>
+    <div class="cta-box">
+      <h3>Réservez votre rendez-vous</h3>
+      <p>Choisissez votre soin et votre créneau en ligne, à tout moment.</p>
+      <a class="btn" href="https://www.planity.com/beaute-shiva-73000-bassens" target="_blank" rel="noopener">Prendre rendez-vous</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap bar">
+    <div class="brand">Beauté Shiva</div>
+    <div>Institut de beauté · Bassens, Savoie · depuis 1991</div>
+  </div>
+</footer>
+
+</body>
+</html>
