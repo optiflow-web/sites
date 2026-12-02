@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr Lavage Esthétique — Soins auto & rénovation à Temara</title>
+<meta name="description" content="Polissage, detailing, protection céramique, covering, rénovation jantes et cuir. Service à domicile à Temara. Demandez votre devis.">
+<style>
+  :root{
+    --bg:#0e1217; --bg2:#151b22; --card:#1a222b; --line:#273340;
+    --txt:#eef2f6; --muted:#9fb0c0; --accent:#22d3ee; --accent-ink:#06252b;
+    --ok:#4ade80; --r:14px; --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1080px,100% - 2rem);margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--accent-ink);padding:.5rem 1rem;border-radius:8px;z-index:100}
+  .skip:focus{left:1rem;top:1rem}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+  /* ribbon maquette */
+  .ribbon{background:#1f2a35;color:var(--muted);font-size:.8rem;text-align:center;padding:.45rem 1rem;border-bottom:1px solid var(--line)}
+  .ribbon b{color:var(--txt)}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(14,18,23,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+  .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;letter-spacing:-.02em;text-decoration:none}
+  .brand .mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0ea5e9);display:grid;place-items:center;color:var(--accent-ink);font-weight:900;font-size:1rem}
+  .brand span small{display:block;font-weight:500;color:var(--muted);font-size:.72rem;letter-spacing:.02em}
+  .menu{display:none;gap:1.4rem;list-style:none}
+  .menu a{text-decoration:none;color:var(--muted);font-size:.95rem}
+  .menu a:hover{color:var(--txt)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.7rem 1.2rem;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid transparent;transition:transform .25s var(--ease),background .25s var(--ease);cursor:pointer;font-size:.98rem}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{background:#5ee3f5;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--txt);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--muted)}
+  @media(min-width:860px){.menu{display:flex}}
+  .lbl-short{display:none}
+  @media(max-width:480px){.lbl-long{display:none}.lbl-short{display:inline}}
+
+  /* hero */
+  .hero{padding:3.5rem 0 3rem;background:
+     radial-gradient(900px 400px at 10% -10%,rgba(34,211,238,.18),transparent 60%),
+     radial-gradient(700px 300px at 90% 0%,rgba(14,165,233,.12),transparent 60%),var(--bg)}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1rem}
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--accent)}
+  h1{font-size:clamp(2rem,5.5vw,3.6rem);line-height:1.08;letter-spacing:-.03em;font-weight:900;max-width:16ch}
+  .lead{color:var(--muted);font-size:clamp(1.02rem,1.6vw,1.18rem);max-width:62ch;margin:1.1rem 0 1.7rem}
+  .cta{display:flex;flex-wrap:wrap;gap:.75rem}
+  .pills{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
+  .pill{font-size:.84rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;background:rgba(255,255,255,.02)}
+  .pill b{color:var(--txt)}
+
+  /* sections */
+  section{padding:3.5rem 0}
+  .sec-head{margin-bottom:1.8rem;max-width:62ch}
+  h2{font-size:clamp(1.55rem,3.4vw,2.2rem);letter-spacing:-.025em;line-height:1.15;font-weight:800}
+  .sub{color:var(--muted);margin-top:.5rem}
+  .grid{display:grid;gap:1rem}
+  @media(min-width:640px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:960px){.grid.c3{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.3rem;box-shadow:0 10px 30px rgba(6,37,43,.25);transition:transform .25s var(--ease),border-color .25s var(--ease)}
+  .card:hover{transform:translateY(-3px);border-color:#3a4a5a}
+  .ico{width:44px;height:44px;border-radius:12px;background:rgba(34,211,238,.12);color:var(--accent);display:grid;place-items:center;margin-bottom:.9rem}
+  .ico svg{width:22px;height:22px}
+  .card h3{font-size:1.08rem;margin-bottom:.35rem;letter-spacing:-.01em}
+  .card p{color:var(--muted);font-size:.95rem}
+  .price{margin-top:.9rem;display:inline-block;font-size:.82rem;color:var(--txt);border:1px dashed var(--line);border-radius:8px;padding:.3rem .6rem}
+
+  /* bandeau domicile */
+  .band{background:linear-gradient(135deg,rgba(34,211,238,.14),rgba(14,165,233,.08));border:1px solid rgba(34,211,238,.35);border-radius:var(--r);padding:1.4rem;display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap}
+  .band .ico{margin:0}
+  .band h3{font-size:1.1rem}
+  .band p{color:var(--muted)}
+
+  /* réalisations */
+  .shot{aspect-ratio:4/3;border-radius:var(--r);border:1px dashed var(--line);background:
+     repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 10px,transparent 10px 20px),linear-gradient(180deg,#1a222b,#121920);
+     display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.9rem;padding:1rem}
+  .shot b{display:block;color:var(--txt);margin-bottom:.2rem}
+
+  /* contact */
+  .contact{display:grid;gap:1.2rem}
+  @media(min-width:900px){.contact{grid-template-columns:1.05fr .95fr}}
+  .info p{margin:.35rem 0;color:var(--muted)}
+  .info a{color:var(--txt);text-decoration:none;border-bottom:1px solid var(--line)}
+  .info a:hover{border-color:var(--accent)}
+  .info .row{display:flex;gap:.7rem;align-items:flex-start;margin:.9rem 0}
+  .info .row .ico{width:36px;height:36px;margin:0;flex:none}
+  form{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.3rem}
+  label{display:block;font-size:.88rem;color:var(--muted);margin:.8rem 0 .3rem}
+  input,select,textarea{width:100%;min-height:44px;background:#0f151b;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font:inherit;font-size:16px}
+  textarea{min-height:110px;resize:vertical}
+  input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(34,211,238,.18)}
+  .note{font-size:.82rem;color:var(--muted);margin-top:.7rem}
+  .sent{display:none;margin-top:.9rem;color:var(--ok);font-weight:600}
+
+  footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.88rem}
+  footer .cols{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="ribbon">Maquette de démonstration — <b>version proposée à Mr Lavage Esthétique</b>. Les textes et photos restent à valider avec vous.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><span class="mark">ML</span><span>Mr Lavage Esthétique<small>Soins auto &amp; rénovation · Temara</small></span></a>
+    <ul class="menu">
+      <li><a href="#prestations">Prestations</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#contact"><span class="lbl-long">Demander un devis</span><span class="lbl-short">Devis</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Temara · service à domicile disponible</div>
+      <h1>Votre voiture comme au premier jour.</h1>
+      <p class="lead">Tous types de soins auto et de rénovation : polissage, detailing, protection nanocéramique, covering, jantes, cuir. Nous intervenons à l'atelier ou directement chez vous.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#contact">Demander un devis</a>
+        <a class="btn btn-ghost" href="tel:+212612887624">Appeler · 06 12 88 76 24</a>
+      </div>
+      <div class="pills">
+        <span class="pill"><b>18,7 k</b> abonnés Instagram</span>
+        <span class="pill">Intérieur &amp; extérieur</span>
+        <span class="pill">Déplacement à domicile</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="prestations">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Nos prestations</h2>
+        <p class="sub">Chaque intervention est adaptée à votre véhicule. Les tarifs sont établis sur devis, selon l'état et la taille du véhicule.</p>
+      </div>
+      <div class="grid c3">
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3>Polissage</h3>
+          <p>Correction des micro-rayures et des traces d'usure pour retrouver la profondeur et la brillance de la peinture.</p>
+          <span class="price">Tarif : sur devis</span>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l2-5a2 2 0 0 1 1.9-1.3h10.2A2 2 0 0 1 19 8l2 5"/><path d="M3 13h18v5H3z"/><circle cx="7" cy="18" r="1.5"/><circle cx="17" cy="18" r="1.5"/></svg></div>
+          <h3>Detailing complet</h3>
+          <p>Nettoyage en profondeur de l'intérieur et de l'extérieur, finition soignée jusque dans les détails.</p>
+          <span class="price">Tarif : sur devis</span>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Protection nanocéramique</h3>
+          <p>Traitement protecteur de la carrosserie : surface plus résistante, entretien plus simple, éclat qui dure.</p>
+          <span class="price">Tarif : sur devis</span>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 10-10-3-3L5 16z"/><path d="M13 7l3 3"/></svg></div>
+          <h3>Covering &amp; wrap</h3>
+          <p>Personnalisation ou changement de couleur de la carrosserie par film adhésif, pose précise et propre.</p>
+          <span class="price">Tarif : sur devis</span>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></div>
+          <h3>Rénovation jantes</h3>
+          <p>Remise en état des jantes rayées ou ternies pour un rendu net et homogène.</p>
+          <span class="price">Tarif : sur devis</span>
+        </article>
+        <article class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11V7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><path d="M4 11h16v4a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z"/><path d="M7 18v2M17 18v2"/></svg></div>
+          <h3>Cuir &amp; intérieur</h3>
+          <p>Nettoyage et rénovation des sièges, cuirs et surfaces intérieures : saletés et traces éliminées, matière entretenue.</p>
+          <span class="price">Tarif : sur devis</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
+        <div>
+          <h3>Service à domicile</h3>
+          <p>Nous nous déplaçons chez vous ou sur votre lieu de travail, à Temara et aux alentours. Indiquez-le simplement dans votre demande de devis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="realisations">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Nos réalisations</h2>
+        <p class="sub">Avant / après de nos interventions. Ces emplacements accueilleront vos propres photos, reprises de votre page Instagram.</p>
+      </div>
+      <div class="grid c3">
+        <div class="shot"><div><b>Photo à insérer</b>Rénovation siège — avant / après</div></div>
+        <div class="shot"><div><b>Photo à insérer</b>Polissage carrosserie</div></div>
+        <div class="shot"><div><b>Photo à insérer</b>Protection céramique</div></div>
+        <div class="shot"><div><b>Photo à insérer</b>Covering wrap</div></div>
+        <div class="shot"><div><b>Photo à insérer</b>Rénovation jantes</div></div>
+        <div class="shot"><div><b>Photo à insérer</b>Intérieur &amp; cuir</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Demander un devis</h2>
+        <p class="sub">Décrivez votre véhicule et la prestation souhaitée : nous vous répondons rapidement avec un tarif clair.</p>
+      </div>
+      <div class="contact">
+        <div class="info">
+          <div class="row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <div><strong>Atelier</strong><p>7 angle rue Azzohd et rue Attawadoe<br>Quartier Al Wifaq, Temara 13000</p></div></div>
+          <div class="row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L8.1 9.7a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.4c.8.3 1.7.5 2.6.7a2 2 0 0 1 1.7 2z"/></svg></div>
+            <div><strong>Téléphone</strong><p><a href="tel:+212612887624">06 12 88 76 24</a> · <a href="tel:+212612999993">06 12 99 99 93</a></p></div></div>
+          <div class="row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+            <div><strong>Instagram</strong><p><a href="https://www.instagram.com/mr_lavage1/" target="_blank" rel="noopener">@mr_lavage1</a> · 18,7 k abonnés</p></div></div>
+          <div class="row"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><strong>Horaires</strong><p>[À COMPLÉTER — vos horaires d'ouverture]</p></div></div>
+        </div>
+        <form id="devis" novalidate>
+          <label for="nom">Votre nom</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Nom et prénom">
+          <label for="tel">Votre téléphone</label>
+          <input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="06 …">
+          <label for="presta">Prestation souhaitée</label>
+          <select id="presta" name="presta">
+            <option>Polissage</option><option>Detailing complet</option><option>Protection nanocéramique</option>
+            <option>Covering / wrap</option><option>Rénovation jantes</option><option>Cuir &amp; intérieur</option><option>Autre / je ne sais pas</option>
+          </select>
+          <label for="dom">Lieu d'intervention</label>
+          <select id="dom" name="dom"><option>À l'atelier (Temara)</option><option>À domicile</option></select>
+          <label for="msg">Votre véhicule et votre demande</label>
+          <textarea id="msg" name="msg" placeholder="Modèle, état, ce que vous souhaitez…"></textarea>
+          <div style="margin-top:1rem"><button class="btn btn-primary" type="submit">Envoyer ma demande</button></div>
+          <p class="note">Maquette : le formulaire est présenté à titre de démonstration. Sur le site final, votre demande vous sera envoyée directement.</p>
+          <p class="sent" id="sent">Merci, votre demande est bien notée (démonstration).</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div><strong style="color:var(--txt)">Mr Lavage Esthétique</strong> · Soins auto &amp; rénovation · Temara</div>
+    <div><a href="tel:+212612887624" style="text-decoration:none">06 12 88 76 24</a> · <a href="https://www.instagram.com/mr_lavage1/" target="_blank" rel="noopener" style="text-decoration:none">Instagram</a></div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var f=document.getElementById('devis'), s=document.getElementById('sent');
+    if(!f) return;
+    f.addEventListener('submit',function(e){ e.preventDefault(); s.style.display='block'; try{ s.scrollIntoView({block:'nearest'}); }catch(_){} });
+  })();
+</script>
+</body>
+</html>
