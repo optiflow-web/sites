@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zainliss – Lissage Uniikon au Blanc-Mesnil (maquette)</title>
-<meta name="description" content="Maquette de site pour Zainliss : lissage Uniikon et nanoplastie sur rendez-vous au Blanc-Mesnil (93). Résultats, tarifs et réservation.">
+<title>Zainliss – Lissage indien au Blanc-Mesnil (maquette)</title>
+<meta name="description" content="Maquette de site pour Zainliss : lissage indien et nanoplastie sur rendez-vous au Blanc-Mesnil (93). Résultats, tarifs et réservation.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#FBF5F1">
 <style>
@@ -94,7 +94,8 @@ p{margin:0}
 .faits b{display:block;font-size:17px}
 .faits span{font-size:15px;color:var(--gris)}
 
-.cartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(36px,5vw,64px)}
+.cartes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(36px,5vw,64px)}
+.carte .inclus{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--framboise);border-top:1px solid var(--trait);padding-top:14px;margin-top:4px}
 .carte{background:var(--blanc);border:1px solid var(--trait);border-radius:22px;padding:28px 26px;display:grid;gap:12px;align-content:start}
 .carte .num{font:italic 500 20px/1 var(--titre);color:var(--framboise)}
 .carte p{color:var(--gris);font-size:16px}
@@ -120,7 +121,8 @@ p{margin:0}
 .ligne:last-of-type{border-bottom:0}
 .ligne b{font-weight:600;font-size:17px}
 .ligne small{display:block;font-size:14.5px;color:#C9B6BA;font-weight:400}
-.prix{font:600 30px/1 var(--titre);color:var(--rose-clair);white-space:nowrap}
+.prix{font:600 34px/1 var(--titre);font-variant-numeric:lining-nums;color:var(--rose-clair);white-space:nowrap}
+.plus{margin-top:10px;justify-self:start;font-size:14px;font-weight:600;letter-spacing:.06em;padding:9px 16px;border-radius:999px;background:var(--rose-clair);color:var(--nuit)}
 .fond-nuit .a-completer{background:transparent;color:#D9C9CC;border-color:var(--rose)}
 .fond-nuit .a-completer strong{color:var(--rose-clair)}
 
@@ -171,7 +173,7 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
-<div class="demo"><b>Maquette de démonstration</b> préparée pour @zainliss___. Les textes viennent de votre page Instagram, à valider avec vous.</div>
+<div class="demo"><b>Maquette de démonstration</b> préparée pour @zainliss___. Textes et tarifs repris de votre page Instagram et de votre affiche, à valider avec vous.</div>
 
 <header class="haut">
   <div class="haut-in">
@@ -190,9 +192,9 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
 <main id="contenu">
   <section class="bloc hero" id="accueil">
     <div>
-      <p class="sur">Lissage Uniikon · Le Blanc-Mesnil (93)</p>
+      <p class="sur">Lissage indien · Le Blanc-Mesnil (93)</p>
       <h1>Des cheveux lisses, brillants, <em>sans casser la fibre</em></h1>
-      <p class="lead">Lissage Uniikon et nanoplastie, sur rendez-vous. Un soin qui respecte la fibre, sublime la matière et transforme la texture.</p>
+      <p class="lead">Lissage indien et nanoplastie, sur rendez-vous. Un soin qui respecte la fibre, sublime la matière et transforme la texture.</p>
       <div class="actions">
         <a class="btn plein" href="#rdv">Prendre rendez-vous</a>
         <a class="btn fil" href="#resultats">Voir les résultats</a>
@@ -211,9 +213,9 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
 
   <div class="ruban">
     <ul aria-label="Les trois promesses du soin">
-      <li>Brillance</li>
-      <li>Nutrition</li>
-      <li>Souplesse</li>
+      <li>Lisse</li>
+      <li>Brillant</li>
+      <li>Durable</li>
     </ul>
   </div>
 
@@ -248,18 +250,14 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
       <div class="cartes">
         <article class="carte">
           <span class="num">01</span>
-          <h3>Lissage Uniikon</h3>
-          <p>Le soin signature : des cheveux lisses, disciplinés et brillants, sans casser la fibre.</p>
+          <h3>Lissage indien</h3>
+          <p>Lisse, brillant, durable. Le soin signature Uniikon Indiana Gloss, sans casser la fibre.</p>
+          <p class="inclus">Lissement soin scellant · Masque finition effet soie</p>
         </article>
         <article class="carte">
           <span class="num">02</span>
           <h3>Nanoplastie</h3>
           <p>Brillance, nutrition et souplesse, pour une chevelure plus facile à coiffer au quotidien.</p>
-        </article>
-        <article class="carte">
-          <span class="num">03</span>
-          <h3>Indiana Gloss</h3>
-          <div class="a-completer"><strong>À compléter</strong>Votre description de ce soin, avec vos mots.</div>
         </article>
       </div>
     </section>
@@ -295,13 +293,14 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
           <p class="sur">Tarifs</p>
           <h2>Des prix clairs, <em>selon votre longueur</em></h2>
           <p class="lead">Le prix dépend de la longueur de vos cheveux. Pas de surprise au moment de payer.</p>
-          <div class="a-completer"><strong>À compléter</strong>Envoyez-moi vos tarifs et je les ajoute ici. Les longueurs ci-contre sont un exemple de présentation.</div>
+          <div class="a-completer"><strong>À compléter</strong>Le tarif de la nanoplastie, si vous souhaitez l'afficher.</div>
         </div>
         <div class="tarifs">
-          <div class="ligne"><b>Cheveux courts<small>Lissage Uniikon</small></b><span class="prix" aria-label="Prix à compléter">— €</span></div>
-          <div class="ligne"><b>Cheveux mi-longs<small>Lissage Uniikon</small></b><span class="prix" aria-label="Prix à compléter">— €</span></div>
-          <div class="ligne"><b>Cheveux longs<small>Lissage Uniikon</small></b><span class="prix" aria-label="Prix à compléter">— €</span></div>
-          <div class="ligne"><b>Nanoplastie<small>Selon la longueur</small></b><span class="prix" aria-label="Prix à compléter">— €</span></div>
+          <div class="ligne"><b>Cheveux courts<small>Lissage indien</small></b><span class="prix">90 €</span></div>
+          <div class="ligne"><b>Cheveux mi-longs<small>Lissage indien</small></b><span class="prix">120 €</span></div>
+          <div class="ligne"><b>Cheveux longs<small>Lissage indien</small></b><span class="prix">150 €</span></div>
+          <div class="ligne"><b>Cheveux extra longs<small>Lissage indien</small></b><span class="prix">180 €</span></div>
+          <p class="plus">+ 10 € pour les cheveux épais</p>
         </div>
       </div>
     </section>
@@ -325,12 +324,12 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
       <div class="deux">
         <div class="tete">
           <p class="sur">Réservation</p>
-          <h2>Prenez <em>rendez-vous</em></h2>
+          <h2>Prête pour des <em>cheveux de rêve ?</em></h2>
           <p class="lead">Indiquez votre longueur et le soin souhaité. Vous recevez une réponse avec les créneaux disponibles.</p>
           <div class="autres">
+            <a class="btn plein" href="https://wa.me/33765815690" rel="noopener">WhatsApp : 07 65 81 56 90</a>
             <a class="btn fil" href="https://www.instagram.com/zainliss___/" rel="noopener">Écrire sur Instagram</a>
           </div>
-          <div class="a-completer"><strong>À compléter</strong>Un bouton WhatsApp peut être ajouté ici, si vous le souhaitez.</div>
         </div>
         <form id="demande" novalidate>
           <div class="rang">
@@ -340,9 +339,8 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
           <div class="rang">
             <label for="soin">Soin souhaité
               <select id="soin" name="soin">
-                <option>Lissage Uniikon</option>
+                <option>Lissage indien</option>
                 <option>Nanoplastie</option>
-                <option>Indiana Gloss</option>
                 <option>Je ne sais pas encore</option>
               </select>
             </label>
@@ -351,6 +349,7 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
                 <option>Courts</option>
                 <option>Mi-longs</option>
                 <option>Longs</option>
+                <option>Extra longs</option>
               </select>
             </label>
           </div>
@@ -367,7 +366,7 @@ footer{border-top:1px solid var(--trait);background:var(--blanc)}
 <footer>
   <div class="pied">
     <a class="marque" href="#accueil" aria-label="Zainliss, retour en haut de page"><b>Zainliss</b><span>Lissage · Le Blanc-Mesnil (93)</span></a>
-    <span>Sur rendez-vous uniquement · <a href="https://www.instagram.com/zainliss___/" rel="noopener">Instagram @zainliss___</a></span>
+    <span>Sur rendez-vous · WhatsApp 07 65 81 56 90 · <a href="https://www.instagram.com/zainliss___/" rel="noopener">Instagram @zainliss___</a></span>
     <small>Maquette réalisée par OptiFlow</small>
   </div>
 </footer>
