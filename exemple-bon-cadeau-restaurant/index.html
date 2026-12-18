@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bon cadeau restaurant</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#17100c);--ink:light-dark(#2b1a12,#f6ece0);--soft:light-dark(#6b5446,#cdb8a6);--rose:light-dark(#6e1f2a,#5a1822);--blush:light-dark(#f3e7d6,#261a13);--leaf:light-dark(#8a5a12,#e0b25c);--line:light-dark(#e6d4bd,#4a3426);--panel:light-dark(#ffffff,#21160f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+button,input,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--ink);color:var(--bg);text-align:center;font-size:14px;padding:8px 16px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:16px;background:var(--rose);color:#fff}
+.logo{display:flex;align-items:center;gap:10px;font-family:Georgia,"Times New Roman",serif;font-size:24px;color:#fff;text-decoration:none}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:500}
+nav ul a{opacity:.9}nav ul a:hover{opacity:1;text-decoration:underline}
+</style>
+<div class="demo">Exemple de démonstration : restaurant fictif, aucun paiement réel.</div>
+<nav class="band" style="padding-block:16px">
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;width:100%">
+    <a class="logo" href="#offrir"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#f3e7d6"/><circle cx="15" cy="15" r="8" fill="none" stroke="#c99a4a" stroke-width="2"/><path d="M5 4v9M3 4v5a2 2 0 0 0 4 0V4M5 13v14M25 4c-3 2-3 8 0 10v13" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>La Table des Saules</a>
+    <ul><li><a href="#offrir">Offrir un bon</a></li><li><a href="#comment">Comment ça marche</a></li><li><a href="#infos">Le restaurant</a></li></ul>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding-top:8px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.lead{font-size:17px;max-width:34em;margin:14px 0 22px;color:#f3dcc4}
+.card{--c1:#f7e6ea;--c2:#d99aa6;--f1:#8a1c2c;--f2:#c94a5c;--tx:#3d0d16;position:relative;aspect-ratio:1.6;border-radius:20px;background:linear-gradient(135deg,var(--c1),var(--c2));color:var(--tx);padding:clamp(16px,3vw,28px);box-shadow:0 22px 40px rgba(40,10,5,.35);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.card[data-t=anniv]{--c1:#fbf0d6;--c2:#e8c27a;--f1:#9a6410;--f2:#d39a3a;--tx:#3e2806}
+.card[data-t=merci]{--c1:#e9efe3;--c2:#b9caa6;--f1:#4c6b2f;--f2:#86a35e;--tx:#1f2e12}
+.card svg.bq{position:absolute;right:-4%;bottom:-6%;width:52%;height:auto}
+.card .k{font-size:14px;font-weight:700;opacity:.8}
+.card .amt{font-family:Georgia,"Times New Roman",serif;font-size:clamp(40px,7vw,64px);line-height:1}
+.card .to{font-weight:700;font-size:17px;max-width:58%}
+.card .msg{font-style:italic;max-width:56%;font-size:15px;overflow-wrap:anywhere}
+.card .ft{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;font-weight:500;max-width:60%}
+.shop{display:flex;align-items:center;gap:8px;font-family:Georgia,"Times New Roman",serif;font-size:18px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.badges span{background:rgba(255,255,255,.14);border-radius:999px;padding:6px 14px;font-size:14px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.card{aspect-ratio:auto;min-height:250px;gap:10px}.card svg.bq{width:46%;right:-6%;bottom:-4%}.card .to{font-size:16px}}
+</style>
+<section class="band hero" id="offrir">
+  <div class="wrap">
+    <div>
+      <h1>Offrez un bon repas, même de loin</h1>
+      <p class="lead">Choisissez un montant, écrivez un petit mot : le bon cadeau arrive par e-mail en une minute. La personne vient le dépenser au restaurant quand elle veut, en réservant comme d’habitude.</p>
+      <div class="card" id="card" data-t="valentin" aria-live="polite">
+        <div>
+          <div class="shop">La Table des Saules</div>
+          <div class="k" id="cOcc">Bon cadeau · Saint-Valentin</div>
+        </div>
+        <div class="amt" id="cAmt">50 €</div>
+        <div>
+          <div class="to" id="cTo">Pour Léa, de la part de Thomas</div>
+          <div class="msg" id="cMsg"></div>
+        </div>
+        <div class="ft"><span id="cCode">Code : TDS-••••-••••</span><span id="cVal"></span></div>
+        <svg class="bq" viewBox="0 0 220 240" aria-hidden="true">
+          <circle cx="104" cy="150" r="70" fill="#fffaf2" opacity=".96"/><circle cx="104" cy="150" r="52" fill="none" stroke="var(--f2)" stroke-width="3" opacity=".7"/>
+          <path d="M18 92v52M12 92v24a6 6 0 0 0 12 0V92M18 144v80" stroke="var(--tx)" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+          <path d="M190 90c-10 8-10 34 0 42v92" stroke="var(--tx)" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+          <g id="flowers"></g>
+        </svg>
+      </div>
+      <div class="badges"><span>Valable 12 mois</span><span>Utilisable en plusieurs fois</span><span>Reçu par e-mail</span></div>
+    </div>
+
+    <style>
+    form{background:var(--panel);color:var(--ink);border-radius:20px;padding:clamp(18px,3vw,28px);display:grid;gap:18px;box-shadow:0 18px 36px rgba(40,10,5,.25)}
+    form h2{font-size:28px}
+    .note{font-size:13px;color:var(--soft);margin-top:-10px}
+    fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+    legend,label{font-weight:700;font-size:15px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chips label{position:relative;font-weight:500}
+    .chips input{position:absolute;opacity:0;inset:0}
+    .chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);cursor:pointer;background:var(--bg)}
+    .chips input:checked+span{background:var(--rose);border-color:var(--rose);color:#fff}
+    .chips input:focus-visible+span{outline:3px solid var(--leaf);outline-offset:2px}
+    .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+    .f{display:grid;gap:6px}
+    .f input,.f textarea{font-size:16px;min-height:44px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+    .f textarea{min-height:80px;resize:vertical}
+    .count{font-size:13px;color:var(--soft);text-align:right}
+    #other{width:120px}
+    .pay{min-height:52px;border:0;border-radius:999px;background:var(--leaf);color:#fff;font-weight:700;font-size:17px;cursor:pointer}
+    .pay:hover{filter:brightness(1.08)}
+    .safe{font-size:13px;color:var(--soft);text-align:center;margin:-6px 0 0}
+    @media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
+    </style>
+    <form id="gift" novalidate>
+      <h2>Votre bon cadeau</h2>
+      <p class="note">Exemple déjà rempli pour la démonstration.</p>
+      <fieldset>
+        <legend>Montant</legend>
+        <div class="chips" id="amounts"></div>
+        <div class="f" style="grid-template-columns:auto auto;justify-content:start;align-items:center;gap:10px"><label for="other" style="font-weight:500">Autre montant</label><input id="other" type="number" min="20" max="400" step="5" inputmode="numeric" placeholder="€"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Occasion</legend>
+        <div class="chips" id="occs"></div>
+      </fieldset>
+      <div class="row">
+        <div class="f"><label for="to">Pour</label><input id="to" maxlength="24" value="Léa"></div>
+        <div class="f"><label for="from">De la part de</label><input id="from" maxlength="24" value="Thomas"></div>
+      </div>
+      <div class="f"><label for="msg">Petit mot</label><textarea id="msg" maxlength="120">Un dîner rien que pour nous deux.</textarea><div class="count" id="count"></div></div>
+      <button class="pay" type="submit" id="payBtn">Offrir ce bon · 80 €</button>
+      <p class="safe">Paiement par carte sur la page sécurisée du restaurant.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.how{background:var(--blush)}
+.how h2,.info h2{font-size:clamp(30px,4vw,42px);margin-bottom:24px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.step{background:var(--panel);border-radius:18px;padding:22px;display:grid;gap:10px;align-content:start}
+.step h3{font-size:24px}
+.step p{margin:0;color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="comment">
+  <div class="wrap">
+    <h2>Comment ça marche</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+.info .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.info dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0}
+.info dt{font-weight:700}.info dd{margin:0;color:var(--soft)}
+.price{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:7em minmax(0,1fr);align-items:center;gap:12px;font-size:15px}
+.bar i{display:block;height:14px;border-radius:999px;background:var(--rose)}
+footer{background:var(--ink);color:var(--bg);font-size:14px;text-align:center}
+@media(max-width:760px){.info .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band info" id="infos">
+  <div class="wrap">
+    <div>
+      <h2>Le restaurant</h2>
+      <dl>
+        <dt>Adresse</dt><dd>4 place des Saules, Tours</dd>
+        <dt>Horaires</dt><dd>Mardi au samedi, 12 h – 14 h et 19 h – 22 h</dd>
+        <dt>Le bon</dt><dd>Valable 12 mois, sur la carte et les boissons, en une ou plusieurs fois. Le restaurant choisit ses règles (par exemple : hors soirées spéciales).</dd>
+      </dl>
+      <p class="note" style="margin-top:12px">Restaurant, adresse et horaires inventés pour l'exemple.</p>
+    </div>
+    <div class="price">
+      <h3 style="font-size:24px;margin-bottom:6px">Ce que permet chaque montant</h3>
+      <div id="bars"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:24px">La Table des Saules · restaurant fictif · page bon cadeau réalisée par OptiFlow</footer>
+
+<style>
+dialog{border:0;border-radius:22px;padding:0;max-width:min(520px,calc(100vw - 32px));width:100%;background:var(--panel);color:var(--ink);box-shadow:0 30px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(23,16,12,.6)}
+.dlg{padding:24px;display:grid;gap:16px}
+.dlg h2{font-size:30px}
+.dlg p{margin:0}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.ghost{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font-weight:500}
+.ok{display:flex;gap:16px;align-items:center}
+.qr{flex:none;width:112px;height:112px;background:#fff;border-radius:10px;padding:6px}
+.code{font-family:Georgia,"Times New Roman",serif;font-size:26px;letter-spacing:.04em}
+</style>
+<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const AM=[40,80,120,160];
+const OCC=[{k:'valentin',l:'Saint-Valentin'},{k:'anniv',l:'Anniversaire'},{k:'merci',l:'Merci'}];
+const STEPS=[
+ {t:'Vous choisissez',p:'Un montant, une occasion et un petit mot. L’aperçu du bon change en direct.',s:'<rect x="6" y="10" width="36" height="24" rx="5" fill="var(--rose)"/><circle cx="34" cy="22" r="5" fill="#e8c27a"/>'},
+ {t:'Vous payez',p:'Par carte, sur la page sécurisée du restaurant. L’argent va directement au restaurant.',s:'<rect x="6" y="12" width="36" height="22" rx="4" fill="var(--leaf)"/><rect x="6" y="17" width="36" height="5" fill="#5a3a08"/><rect x="11" y="26" width="12" height="3" rx="1.5" fill="#fff"/>'},
+ {t:'Le bon arrive',p:'Par e-mail en une minute, avec un QR code. La personne le montre au restaurant au moment de l’addition.',s:'<path d="M6 14h36v22H6z" fill="#f3e7d6"/><path d="M6 14l18 13 18-13" fill="none" stroke="var(--rose)" stroke-width="3"/>'}
+];
+const BARS=[{a:40,t:'Un déjeuner pour une personne'},{a:80,t:'Un dîner pour deux'},{a:120,t:'Un dîner pour deux avec le vin'},{a:160,t:'Le menu dégustation pour deux'}];
+
+$('amounts').innerHTML=AM.map(a=>`<label><input type="radio" name="amt" value="${a}" ${a===80?'checked':''}><span>${a} €</span></label>`).join('');
+$('occs').innerHTML=OCC.map(o=>`<label><input type="radio" name="occ" value="${o.k}" ${o.k==='valentin'?'checked':''}><span>${o.l}</span></label>`).join('');
+$('steps').innerHTML=STEPS.map(s=>`<div class="step"><svg width="48" height="44" viewBox="0 0 48 44" aria-hidden="true">${s.s}</svg><h3>${s.t}</h3><p>${s.p}</p></div>`).join('');
+$('bars').innerHTML=BARS.map(b=>`<div class="bar"><b>${b.a} €</b><div><i style="width:${Math.round(b.a/1.6)}%"></i><span style="font-size:14px;color:var(--soft)">${b.t}</span></div></div>`).join('');
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const flower=(x,y,r)=>[1,.72,.45].map((k,i)=>`<circle cx="${x}" cy="${y}" r="${r*k}" fill="${i===1?'var(--f1)':i===0?'var(--f2)':'#fff3c4'}" opacity="${i===0?.95:1}"/>`).join('')+`<path d="M${x-r*.9} ${y} a${r*.9} ${r*.9} 0 0 1 ${r*1.8} 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>`;
+$('flowers').innerHTML='<path d="M74 40h40l-4 34a16 16 0 0 1-32 0z" fill="var(--f1)" opacity=".9"/><path d="M94 92v34M80 128h28" stroke="var(--tx)" stroke-width="4" stroke-linecap="round" opacity=".6"/><path d="M120 46h40l-4 34a16 16 0 0 1-32 0z" fill="var(--f2)" opacity=".9"/><path d="M140 98v34M126 134h28" stroke="var(--tx)" stroke-width="4" stroke-linecap="round" opacity=".6"/>';
+
+const d=new Date();d.setFullYear(d.getFullYear()+1);
+const until=d.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+const CH='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+const rnd=n=>Array.from({length:n},()=>CH[Math.floor(Math.random()*CH.length)]).join('');
+
+const state=()=>{
+ const o=+$('other').value;
+ const a=o>=20&&o<=300?o:+(document.querySelector('input[name=amt]:checked')||{value:80}).value;
+ return {a,occ:(document.querySelector('input[name=occ]:checked')||{value:'valentin'}).value,to:$('to').value.trim(),from:$('from').value.trim(),msg:$('msg').value.trim()};
+};
+const render=()=>{
+ const s=state();
+ $('card').dataset.t=s.occ;
+ $('cOcc').textContent='Bon cadeau · '+OCC.find(o=>o.k===s.occ).l;
+ $('cAmt').textContent=s.a+' €';
+ $('cTo').textContent=(s.to?'Pour '+s.to:'Pour vous')+(s.from?', de la part de '+s.from:'');
+ $('cMsg').textContent=s.msg?'« '+s.msg+' »':'';
+ $('cVal').textContent='Valable jusqu’au '+until;
+ $('payBtn').textContent='Offrir ce bon · '+s.a+' €';
+ $('count').textContent=s.msg.length+' / 120';
+ try{localStorage.setItem('saules-bon',JSON.stringify(s))}catch(e){}
+};
+try{const s=JSON.parse(localStorage.getItem('saules-bon')||'null');if(s){
+ const r=document.querySelector(`input[name=amt][value="${s.a}"]`);if(r)r.checked=true;else $('other').value=s.a;
+ const q=document.querySelector(`input[name=occ][value="${s.occ}"]`);if(q)q.checked=true;
+ $('to').value=s.to||'';$('from').value=s.from||'';$('msg').value=s.msg||'';}}catch(e){}
+
+$('gift').addEventListener('input',e=>{if(e.target.name==='amt')$('other').value='';render()});
+
+const qr=code=>{let h=0;for(const c of code)h=(h*31+c.charCodeAt(0))>>>0;const n=21,cells=[];
+ const fin=(x,y)=>`<rect x="${x}" y="${y}" width="7" height="7" fill="#2b1a12"/><rect x="${x+1}" y="${y+1}" width="5" height="5" fill="#fff"/><rect x="${x+2}" y="${y+2}" width="3" height="3" fill="#2b1a12"/>`;
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){if((x<8&&y<8)||(x>12&&y<8)||(x<8&&y>12))continue;h=(h*1103515245+12345)>>>0;if(h>>>16&1)cells.push(`<rect x="${x}" y="${y}" width="1" height="1" fill="#2b1a12"/>`)}
+ return `<svg class="qr" viewBox="0 0 21 21" shape-rendering="crispEdges" aria-label="QR code du bon">${fin(0,0)+fin(14,0)+fin(0,14)+cells.join('')}</svg>`;};
+
+const dlg=$('dlg'),body=$('dlgBody');
+const step1=s=>{body.innerHTML=`<h2>Paiement</h2>
+ <p>Ici, votre client paierait <b>${s.a} €</b> par carte, sur la page sécurisée du restaurant. L’argent arrive directement sur le compte du restaurant.</p>
+ <p class="note" style="margin:0">Démonstration : aucun paiement n’est fait, aucune carte n’est demandée.</p>
+ <div class="btns"><button class="pay" id="sim" type="button" style="padding:0 22px">Simuler le paiement</button><button class="ghost" id="cl1" type="button">Annuler</button></div>`;
+ $('sim').onclick=()=>step2(s);$('cl1').onclick=()=>dlg.close();};
+const step2=s=>{const code='TDS-'+rnd(4)+'-'+rnd(4);$('cCode').textContent='Code : '+code;
+ body.innerHTML=`<h2>Bon envoyé !</h2>
+ <p>${esc(s.to?s.to:'La personne')} reçoit son bon de <b>${s.a} €</b> par e-mail. Il suffit de montrer ce code au restaurant :</p>
+ <div class="ok">${qr(code)}<div><div class="code">${code}</div><div class="note" style="margin:4px 0 0">Valable jusqu’au ${until}</div></div></div>
+ <div class="btns"><button class="pay" id="cp" type="button" style="padding:0 22px">Copier le code</button><button class="ghost" id="cl2" type="button">Fermer</button></div>
+ <p class="note" id="cpMsg" style="margin:0"></p>`;
+ $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(code);$('cpMsg').textContent='Code copié.'}catch(e){$('cpMsg').textContent='Copie impossible ici : notez le code ci-dessus.'}};
+ $('cl2').onclick=()=>dlg.close();};
+$('gift').addEventListener('submit',e=>{e.preventDefault();const s=state();step1(s);try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}});
+render();
+}
+</script>
+</body>
+</html>
